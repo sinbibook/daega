@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.33.0",
-    "generatedAt": "2026-11-19T13:12:11.270909687Z",
+    "version": "1.34.0",
+    "generatedAt": "2026-11-30T12:42:16.155039266Z",
     "templateType": "trip_l",
     "propertyId": "01a18a89-f2c5-7559-8d36-6556c5b5d29f",
     "homepageId": "01a1d347-1373-7664-be0b-d4a0340dd06f"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "daega.kr",
-    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13788",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1778801",
     "ybsId": "81837",
     "tripPropertyId": "13788",
     "partnerType": "distributor_b",
